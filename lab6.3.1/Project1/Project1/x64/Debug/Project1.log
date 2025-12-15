@@ -1,0 +1,3 @@
+﻿  lab6.3.1.cpp
+D:\олег\lab6.3.1\Project1\Project1\lab6.3.1.cpp(25,25): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  Project1.vcxproj -> D:\олег\lab6.3.1\Project1\x64\Debug\Project1.exe
